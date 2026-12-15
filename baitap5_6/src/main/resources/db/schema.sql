@@ -1,5 +1,0 @@
-CREATE TABLE IF NOT EXISTS Users (
-    Email      VARCHAR(255) PRIMARY KEY,
-    First_Name VARCHAR(100) NOT NULL,
-    Last_Name  VARCHAR(100) NOT NULL
-);
